@@ -880,6 +880,7 @@
 {"date": "2026-11-06", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3862.0, "units": "BCF"}
 {"date": "2026-11-13", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3882.0, "units": "BCF"}
 {"date": "2026-11-20", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3858.0, "units": "BCF"}
+{"date": "2026-11-27", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3834.0, "units": "BCF"}
 {"date": "1982-08-20", "series": "WCESTUS1", "value": 338764.0, "units": "MBBL"}
 {"date": "1982-08-27", "series": "WCESTUS1", "value": 336138.0, "units": "MBBL"}
 {"date": "1982-09-24", "series": "WCESTUS1", "value": 335586.0, "units": "MBBL"}
@@ -3184,6 +3185,7 @@
 {"date": "2026-11-06", "series": "WCESTUS1", "value": 414417.0, "units": "MBBL"}
 {"date": "2026-11-13", "series": "WCESTUS1", "value": 417797.0, "units": "MBBL"}
 {"date": "2026-11-20", "series": "WCESTUS1", "value": 418906.0, "units": "MBBL"}
+{"date": "2026-11-27", "series": "WCESTUS1", "value": 422194.0, "units": "MBBL"}
 {"date": "1982-08-20", "series": "WCSSTUS1", "value": 270455.0, "units": "MBBL"}
 {"date": "1982-08-27", "series": "WCSSTUS1", "value": 272603.0, "units": "MBBL"}
 {"date": "1982-09-24", "series": "WCSSTUS1", "value": 276833.0, "units": "MBBL"}
@@ -5488,6 +5490,7 @@
 {"date": "2026-11-06", "series": "WCSSTUS1", "value": 279535.0, "units": "MBBL"}
 {"date": "2026-11-13", "series": "WCSSTUS1", "value": 276361.0, "units": "MBBL"}
 {"date": "2026-11-20", "series": "WCSSTUS1", "value": 273465.0, "units": "MBBL"}
+{"date": "2026-11-27", "series": "WCSSTUS1", "value": 270458.0, "units": "MBBL"}
 {"date": "1982-08-20", "series": "WDISTUS1", "value": 149415.0, "units": "MBBL"}
 {"date": "1982-08-27", "series": "WDISTUS1", "value": 154589.0, "units": "MBBL"}
 {"date": "1982-09-24", "series": "WDISTUS1", "value": 158684.0, "units": "MBBL"}
@@ -7792,6 +7795,7 @@
 {"date": "2026-11-06", "series": "WDISTUS1", "value": 103330.0, "units": "MBBL"}
 {"date": "2026-11-13", "series": "WDISTUS1", "value": 104901.0, "units": "MBBL"}
 {"date": "2026-11-20", "series": "WDISTUS1", "value": 105616.0, "units": "MBBL"}
+{"date": "2026-11-27", "series": "WDISTUS1", "value": 106809.0, "units": "MBBL"}
 {"date": "1990-01-05", "series": "WGTSTUS1", "value": 210982.0, "units": "MBBL"}
 {"date": "1990-01-12", "series": "WGTSTUS1", "value": 215395.0, "units": "MBBL"}
 {"date": "1990-01-19", "series": "WGTSTUS1", "value": 219221.0, "units": "MBBL"}
@@ -9717,3 +9721,4 @@
 {"date": "2026-11-06", "series": "WGTSTUS1", "value": 210757.0, "units": "MBBL"}
 {"date": "2026-11-13", "series": "WGTSTUS1", "value": 215949.0, "units": "MBBL"}
 {"date": "2026-11-20", "series": "WGTSTUS1", "value": 217682.0, "units": "MBBL"}
+{"date": "2026-11-27", "series": "WGTSTUS1", "value": 218820.0, "units": "MBBL"}
