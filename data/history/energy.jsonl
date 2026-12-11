@@ -881,6 +881,7 @@
 {"date": "2026-11-13", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3882.0, "units": "BCF"}
 {"date": "2026-11-20", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3858.0, "units": "BCF"}
 {"date": "2026-11-27", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3834.0, "units": "BCF"}
+{"date": "2026-12-04", "series": "NW2_EPG0_SWO_R48_BCF", "value": 3811.0, "units": "BCF"}
 {"date": "1982-08-20", "series": "WCESTUS1", "value": 338764.0, "units": "MBBL"}
 {"date": "1982-08-27", "series": "WCESTUS1", "value": 336138.0, "units": "MBBL"}
 {"date": "1982-09-24", "series": "WCESTUS1", "value": 335586.0, "units": "MBBL"}
