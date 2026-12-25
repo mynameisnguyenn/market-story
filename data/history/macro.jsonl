@@ -67615,6 +67615,7 @@
 {"date": "2026-12-21", "series": "T10Y2Y", "value": 0.16}
 {"date": "2026-12-22", "series": "T10Y2Y", "value": 0.17}
 {"date": "2026-12-23", "series": "T10Y2Y", "value": 0.17}
+{"date": "2026-12-24", "series": "T10Y2Y", "value": 0.19}
 {"date": "1982-01-04", "series": "T10Y3M", "value": 2.32}
 {"date": "1982-01-05", "series": "T10Y3M", "value": 2.24}
 {"date": "1982-01-06", "series": "T10Y3M", "value": 2.43}
@@ -78861,6 +78862,7 @@
 {"date": "2026-12-21", "series": "T10Y3M", "value": 0.57}
 {"date": "2026-12-22", "series": "T10Y3M", "value": 0.57}
 {"date": "2026-12-23", "series": "T10Y3M", "value": 0.57}
+{"date": "2026-12-24", "series": "T10Y3M", "value": 0.58}
 {"date": "2003-01-02", "series": "T10YIE", "value": 1.64}
 {"date": "2003-01-03", "series": "T10YIE", "value": 1.62}
 {"date": "2003-01-06", "series": "T10YIE", "value": 1.63}
@@ -84859,6 +84861,7 @@
 {"date": "2026-12-21", "series": "T10YIE", "value": 2.15}
 {"date": "2026-12-22", "series": "T10YIE", "value": 2.16}
 {"date": "2026-12-23", "series": "T10YIE", "value": 2.17}
+{"date": "2026-12-24", "series": "T10YIE", "value": 2.17}
 {"date": "1948-01-01", "series": "UNRATE", "value": 3.4}
 {"date": "1948-02-01", "series": "UNRATE", "value": 3.8}
 {"date": "1948-03-01", "series": "UNRATE", "value": 4.0}
